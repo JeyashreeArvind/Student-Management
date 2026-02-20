@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student Management System</title>
+<link rel="stylesheet" href="Layout13.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+   <style>
+   
+
+.container {
+    max-width: 1300px;
+    margin: 100px auto;
+}
+
+.header h1 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color:#4D7399 ;
+    letter-spacing: 1px;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.report-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+    gap: 40px;
+}
+
+.report-content {
+    flex: 1;
+}
+
+.report-content h2 {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.report-details h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.report-details p {
+    font-size: 16px;
+    color: #4D7399;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.view-btn {
+    background: #f0f0f0;
+    border: 1px solid var(--border-color);
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.view-btn:hover {
+    background: #e5e5e5;
+}
+
+/* Image Placeholder Styling */
+.report-image img {
+    width: 480px;
+    height: 220px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+
+
+/* Footer Actions */
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.btn-outline {
+    background: rgb(217, 214, 214);
+    border: 1px solid var(--border-color);
+    color: black;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.btn-solid {
+     font-size: 16px;
+   background: linear-gradient(135deg, #0f3057, #0056b3);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+   </style>
+</head>
+<body>
+<header class="navbar">
+    <div class="logos" onclick="window.location.href='Home.html'">
+        <img src="logo.png">
+        <h2>EduLink</h2>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="teacher-dashboard.html" class="active">Dashboard</a>
+        <a href="Attendance2.html" class="active">Attendance</a>
+        <a href="Marks.html" class="active">Marks</a>
+        <a href="Classes.html" class="active">Classes</a>
+        <a href="Report.html" class="active">Report</a>
+        <a href="Profile1.html">Profile</a>
+        <button class="login-btn" onclick="goLogin()">Login</button>
+    </nav>
+    <script>
+    function goLogin(){
+        window.location.href = "Login.html";
+    }
+
+</script>
+
+    <div class="menu-toggle" id="menuToggle">
+        ☰
+    </div>
+</header>
+
+<script>
+    const toggle = document.getElementById("menuToggle");
+    const nav = document.getElementById("navLinks");
+
+    toggle.addEventListener("click", () => {
+        nav.classList.toggle("show");
+    });
+</script>
+
+<main class="container">
+    <header class="header">
+        <h1>Academic Reports</h1>
+        <p>Generate and view reports related to attendance and academic performance.</p>
+    </header>
+
+    <section class="report-section">
+        <div class="report-content">
+            <h2>Attendance</h2>
+            <div class="report-details">
+                <h3>Attendance report (class-wise)</h3>
+                <p>View attendance reports for all classes you teach.</p>
+                <button class="view-btn">View Report &rarr;</button>
+            </div>
+        </div>
+        <div class="report-image">
+             <img src="report1.jpg">
+           
+        </div>
+    </section>
+
+    <section class="report-section">
+        <div class="report-content">
+            <h2>Exam Performance</h2>
+            <div class="report-details">
+                <h3>Exam performance report</h3>
+                <p>View exam performance reports for all classes you teach.</p>
+                <button class="view-btn">View Report &rarr;</button>
+            </div>
+        </div>
+        <div class="report-image">
+             <img src="report2.jpg">
+           
+        </div>
+    </section>
+
+    <section class="report-section">
+        <div class="report-content">
+            <h2>Student Progress</h2>
+            <div class="report-details">
+                <h3>Student progress summary</h3>
+                <p>View a summary of student progress across all subjects.</p>
+                <button class="view-btn">View Report &rarr;</button>
+            </div>
+        </div>
+        <div class="report-image">
+             <img src="report3.jpg">
+           
+        </div>
+    </section>
+
+    <footer class="actions">
+        <button class="btn-outline">Download PDF</button>
+        <button class="btn-solid">Share with Admin</button>
+    </footer>
+</main>
+
+
+</body>
+</html>

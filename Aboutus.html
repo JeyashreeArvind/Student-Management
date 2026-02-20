@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="Layout13.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<style>
+
+.container {
+    max-width: 1400px;
+    margin: 2rem auto;
+    padding: 1rem;
+    line-height: 2;
+    letter-spacing: 1px;
+    
+}
+
+.container h1 {
+    color: #000;
+    padding-bottom: 0.5rem;
+    margin-bottom: 50px;
+}
+
+.container h2 {
+    color: #000;
+    margin-top: 1.5rem;
+    margin-bottom: 50px;
+}
+
+p {
+    margin-bottom: 1rem;
+    font-weight: 400;
+    font-size: 20px;
+}
+</style>
+</head>
+<body>
+ <header class="navbar">
+    <div class="logos" onclick="window.location.href='Home.html'">
+        <img src="logo.png">
+        <h2>EduLink</h2>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="Home.html" >Home</a>
+        <a href="Aboutus.html" class="active">About Us</a>
+        <a href="Features.html">Features</a>
+        <a href="Contact.html">Contact</a>
+        <button class="login-btn" onclick="goLogin()">Login</button>
+    </nav>
+    <script>
+    function goLogin(){
+        window.location.href = "Login.html";
+    }
+
+</script>
+
+    <div class="menu-toggle" id="menuToggle">
+        ☰
+    </div>
+</header>
+
+<script>
+    const toggle = document.getElementById("menuToggle");
+    const nav = document.getElementById("navLinks");
+
+    toggle.addEventListener("click", () => {
+        nav.classList.toggle("show");
+    });
+</script>
+
+<div class="container">
+        <header>
+            <h1>About EduConnect</h1>
+            <p>EduConnect is a modern, reliable Student Management System designed to simplify academic administration and improve communication within educational institutions. We believe in reducing manual work and improving transparency in education.</p>
+        </header>
+        
+        <section class="mission">
+            <h2>Our Mission</h2>
+            <p>Our mission is to empower educational institutions with the tools they need to efficiently manage student data, streamline administrative processes, and foster a collaborative learning environment. We strive to provide a user-friendly platform that enhances the educational experience for students, faculty, and administrators alike.</p>
+        </section>
+        
+        <section class="vision">
+            <h2>Our Vision</h2>
+            <p>Our vision is to be the leading Student Management System, recognized for its innovation, reliability, and commitment to improving educational outcomes. We aim to continuously evolve our platform to meet the changing needs of the education sector and to support institutions in achieving their goals.</p>
+        </section>
+    </div>
+
+
+</body>
+</html>

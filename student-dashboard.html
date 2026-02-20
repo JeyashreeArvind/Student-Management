@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+     <link rel="stylesheet" href="Layout13.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+   <style>
+    .body-cont{
+        padding: 60px 100px;
+    }
+    h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #4f6d8a;
+            margin-bottom: 50px;
+            font-size: 18px;
+        }
+
+        .card-container {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 80px;
+        }
+        .card {
+            background-color: #cfd5db;
+            padding: 30px;
+            width: 350px;
+            border-radius: 12px;
+            border: 2px solid #2d5c88;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+        }
+
+        .card h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .card .main-value {
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .positive {
+            color: green;
+        }
+        .negative {
+            color: red;
+        }
+
+        .neutral {
+            color: #4f6d8a;
+        }
+
+        .quick-actions {
+            margin-top: 20px;
+        }
+
+        .quick-actions h2 {
+            font-size: 28px;
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 20px;
+        }
+        .btn-primary {
+            background: linear-gradient(to right, #2d5c88, #0e2a47);
+            color: white;
+            padding: 14px 28px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+        }
+
+        .btn-secondary {
+            background-color: #d3d7dc;
+            color: #1c1f23;
+            padding: 14px 28px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            opacity: 0.9;
+        }
+         .btn-secondary:hover {
+            background-color: #c0c4c8;
+        }
+
+        /* Responsive */
+        @media (max-width: 1100px) {
+            .card-container {
+                flex-direction: column;
+            }
+
+            .card {
+                width: 100%;
+            }
+
+            body {
+                padding: 40px;
+            }
+        }
+        .container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.main-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 50px;
+    color: #222;
+}
+
+.section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 80px;
+    gap: 60px;
+    cursor: pointer;
+}
+
+.text {
+    flex: 1;
+}
+.small-title {
+    color: #4a6fa5;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.description {
+    color: #5c7ea5;
+    font-size: 16px;
+    line-height: 1.6;
+}
+.image-card {
+    flex: 1;
+    background: #f0e6dc;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-card img {
+    width: 100%;
+    height:200px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+   </style>
+</head>
+<body>
+ <header class="navbar">
+    <div class="logos" onclick="window.location.href='Home.html'">
+        <img src="logo.png">
+        <h2>EduLink</h2>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="student-dashboard.html" class="active">Dashboard</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="result.html">Result</a>
+        <a href="fees.html">Fees</a>
+        <a href="profile.html">Profile</a>
+        <button class="login-btn" onclick="goLogin()">Login</button>
+    </nav>
+    <script>
+    function goLogin(){
+        window.location.href = "Login.html";
+    }
+
+</script>
+
+    <div class="menu-toggle" id="menuToggle">
+        ☰
+    </div>
+</header>
+<div class="body-cont">
+
+<h1>Student Dashboard</h1>
+    <p class="subtitle">
+        Welcome back, Sarah! Here's a summary of your academic progress.
+    </p>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>Attendance</h3>
+            <div class="main-value">92%</div>
+            <div class="positive">+2%</div>
+        </div>
+
+        <div class="card">
+            <h3>Overall Grade</h3>
+            <div class="main-value">A</div>
+            <div class="negative">-1%</div>
+        </div>
+
+        <div class="card">
+            <h3>Fees Due</h3>
+            <div class="main-value">$0</div>
+            <div class="neutral">0%</div>
+        </div>
+    </div>
+    
+    <div class="quick-actions">
+        <h2>Quick Actions</h2>
+
+        <div class="buttons">
+            <button class="btn-primary">View Attendance</button>
+            <button class="btn-secondary">View Results</button>
+        </div>
+    </div>
+    <div class="container">
+        <h1 class="main-title">Academic Overview</h1>
+
+        <!-- Section 1 -->
+        <div class="section" id="section1" onclick="window.location.href='attendance.html'">
+            <div class="text">
+                <p class="small-title">Attendance</p>
+                <h2>Attendance Percentage</h2>
+                <p class="description">
+                    Your attendance rate is currently at 92%. Keep up the good work!
+                </p>
+            </div>
+            <div class="image-card">
+                <img src="dash1.jpg" alt="Attendance">
+            </div>
+        </div>
+
+        <!-- Section 2 -->
+        <div class="section" id="section2" onclick="window.location.href='result.html'">
+            <div class="text">
+                <p class="small-title">Grades</p>
+                <h2>Exam Results and Grades</h2>
+                <p class="description">
+                    Check your latest exam results and grades for all your courses.
+                </p>
+                 </div>
+            <div class="image-card">
+                <img src="dash2.jpg" alt="Grades">
+            </div>
+        </div>
+
+        <!-- Section 3 -->
+        <div class="section" id="section3" onclick="window.location.href='fees.html'">
+            <div class="text">
+                <p class="small-title">Fees</p>
+                <h2>Fee Payment Status</h2>
+                <p class="description">
+                    Your fee payment status is up to date. No outstanding fees.
+                </p>
+            </div>
+            <div class="image-card">
+                <img src="dash3.jpg" alt="Fees">
+            </div>
+        </div>
+
+         <!-- Section 4 -->
+
+         <div class="section" id="section4" onclick="window.location.href='result.html'">
+            <div class="text">
+                <p class="small-title">Report Card</p>
+                <h2>Download Report Card</h2>
+                <p class="description">
+                    Download your latest report card for a detailed overview of your academic performance.
+                </p>
+            </div>
+            <div class="image-card">card
+                <img src="dash4.jpg" alt="Report ">
+            </div>
+        </div>
+
+         <!-- Section 5 -->
+
+        <div class="section" id="section5" onclick="window.location.href='profile.html'">
+            <div class="text">
+                <h1>Profile Management</h1>
+            
+                <h2>Update Personal Profile</h2>
+                <p class="description">
+                    Keep your personal information current by updating your profile.
+                </p>
+            </div>
+            <div class="image-card">
+                <img src="dash5.jpg" alt="Profile">
+            </div>
+        </div>
+
+    </div>
+
+
+    </div>
+
+<footer class="footer">
+        <div class="footer-links">
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+
+        <p class="copyright">
+            ©2024 EduLink. All rights reserved.
+        </p>
+    </footer>
+
+   
+</body>
+</html>

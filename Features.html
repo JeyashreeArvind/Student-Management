@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="Layout13.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<style>
+    
+.features-container {
+    max-width: 1400px;
+    margin:auto;
+    padding: 20px;
+}
+
+.features-container h1 {
+    color:black;
+   margin-left: 20px;
+}
+
+.features-container > p {
+    margin-bottom: 30px;
+    margin-top: 30px;
+    color:#4D7399;
+    margin-left: 20px;
+}
+
+.feature-card {
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.feature-card h3 {
+    color:black;
+    margin-top: 50px;
+}
+
+.feature-card p {
+    font-size:1rem;
+    line-height: 1.4;
+    margin-top: 50px;
+    font-weight: 600px;
+}
+</style>
+</head>
+<body>
+ <header class="navbar">
+    <div class="logos" onclick="window.location.href='Home.html'">
+        <img src="logo.png">
+        <h2>EduLink</h2>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="Home.html" >Home</a>
+        <a href="Aboutus.html">About Us</a>
+        <a href="Features.html" class="active">Features</a>
+        <a href="Contact.html">Contact</a>
+        <button class="login-btn" onclick="goLogin()">Login</button>
+    </nav>
+    <script>
+    function goLogin(){
+        window.location.href = "Login.html";
+    }
+
+</script>
+
+    <div class="menu-toggle" id="menuToggle">
+        ☰
+    </div>
+</header>
+
+<script>
+    const toggle = document.getElementById("menuToggle");
+    const nav = document.getElementById("navLinks");
+
+    toggle.addEventListener("click", () => {
+        nav.classList.toggle("show");
+    });
+</script>
+
+<div class="features-container">
+        <h1>Key Features</h1>
+        <p>Explore the core functionalities of our Student Management System designed to streamline academic administration and enhance communication within educational institutions.</p>
+        
+        
+            <div class="feature-card">
+                <h3>Student Management</h3>
+                <p>Efficiently manage student records, including personal details, enrollment history, and academic progress. Easily search, filter, and update student information.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Attendance Tracking</h3>
+                <p>Monitor student attendance with a user-friendly interface. Generate attendance reports and identify students with attendance issues.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Exams & Results</h3>
+                <p>Manage exams, schedule assessments, and publish results seamlessly. Provide students with access to their exam schedules and results.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Fees Management</h3>
+                <p>Track and manage student fees, including payment history and outstanding balances. Generate fee reports and send reminders for overdue payments.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Teacher Management</h3>
+                <p>Manage teacher profiles, including contact information, qualifications, and assigned courses. Facilitate communication between teachers and administrators.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Reports & Analytics</h3>
+                <p>Generate comprehensive reports on student performance, attendance, fees, and other key metrics. Gain insights into institutional performance with visual analytics.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Role-Based Access</h3>
+                <p>Control access to different features based on user roles, such as administrator, teacher, or student. Ensure data security and privacy with granular access controls.</p>
+            </div>
+        
+    </div>
+
+
+</body>
+</html>

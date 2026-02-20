@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="Layout13.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+   <style>
+    
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin:100px;
+}
+
+.header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.add-btn {
+    padding: 10px 18px;
+    border: none;
+    background-color: #e5e7eb;
+    border-radius: 10px;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background-color: #d1d5db;
+}
+
+/* Table Card */
+.table-card {
+    background: white;
+    border: 2px solid #4D7399 ;
+    border-radius: 12px;
+    overflow: hidden;
+    width:1300px;
+    margin: 100px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+   
+}
+
+thead {
+    background-color: #f3f4f6;
+}
+
+th, td {
+    padding: 20px;
+    text-align: left;
+    font-size: 15px;
+}
+
+th {
+    font-weight: 600;
+    color: #374151;
+    border-bottom: 2px solid #4D7399 ;
+}
+
+tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+tbody tr:last-child {
+    border-bottom: none;
+}
+
+/* Blue text */
+.blue-text {
+    color: #4D7399 ;
+    font-weight: 500;
+}
+
+/* Status badge */
+.status {
+    padding: 8px 20px;
+    border-radius: 10px;
+    font-size: 14px;
+    display: inline-block;
+    min-width: 90px;
+    text-align: center;
+}
+
+.status.active {
+    background-color: #e5e7eb;
+    color: #111827;
+}
+
+.status.inactive {
+    background-color: #e5e7eb;
+    color: #111827;
+}
+
+/* Actions */
+.actions {
+    color: #3b82f6;
+}
+
+.actions-links a {
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.actions-links a:hover {
+    text-decoration: underline;
+}
+
+   </style>
+</head>
+<body>
+ <header class="navbar">
+    <div class="logos" onclick="window.location.href='Home.html'">
+        <img src="logo.png">
+        <h2>EduLink</h2>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="Teachers.html" class="active">Teachers</a>
+        <a href="Students.html" class="active">Students</a>
+        <a href="Attendance1.html">Attendance</a>
+        <a href="Examresults.html">Exams & Results</a>
+        <a href="Fees1.html">Fees</a>
+        <a href="Settings.html">Settings</a>
+        <button class="login-btn" onclick="goLogin()">Login</button>
+    </nav>
+    <script>
+    function goLogin(){
+        window.location.href = "Login.html";
+    }
+
+</script>
+
+    <div class="menu-toggle" id="menuToggle">
+        ☰
+    </div>
+</header>
+
+<script>
+    const toggle = document.getElementById("menuToggle");
+    const nav = document.getElementById("navLinks");
+
+    toggle.addEventListener("click", () => {
+        nav.classList.toggle("show");
+    });
+</script>
+
+<div class="container">
+
+        <div class="header">
+            <h1>Students</h1>
+            <button class="add-btn">Add New Student</button>
+        </div>
+
+        <div class="table-card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Student Name</th>
+                        <th>Roll No</th>
+                        <th>Class</th>
+                        <th>Section</th>
+                        <th>Status</th>
+                        <th class="actions">Actions</th>
+                    </tr>
+                </thead>
+                 <tbody>
+                    <tr>
+                        <td>Sophia Clark</td>
+                        <td class="blue-text">101</td>
+                        <td class="blue-text">10th</td>
+                        <td class="blue-text">A</td>
+                        <td><span class="status active">Active</span></td>
+                        <td class="actions-links">
+                            <a href="#">View</a> |
+                            <a href="#">Edit</a> |
+                            <a href="#">Delete</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Ethan Walker</td>
+                        <td class="blue-text">102</td>
+                        <td class="blue-text">10th</td>
+                        <td class="blue-text">B</td>
+                        <td><span class="status active">Active</span></td>
+                        <td class="actions-links">
+                            <a href="#">View</a> |
+                            <a href="#">Edit</a> |
+                            <a href="#">Delete</a>
+                            </td>
+                    </tr>
+
+                    <tr>
+                        <td>Olivia Reed</td>
+                        <td class="blue-text">103</td>
+                        <td class="blue-text">10th</td>
+                        <td class="blue-text">A</td>
+                        <td><span class="status inactive">Inactive</span></td>
+                        <td class="actions-links">
+                            <a href="#">View</a> |
+                            <a href="#">Edit</a> |
+                            <a href="#">Delete</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Liam Hayes</td>
+                        <td class="blue-text">104</td>
+                        <td class="blue-text">10th</td>
+                        <td class="blue-text">B</td>
+                        <td><span class="status active">Active</span></td>
+                        <td class="actions-links">
+                            <a href="#">View</a> |
+                            <a href="#">Edit</a> |
+                            <a href="#">Delete</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Ava Morgan</td>
+                        <td class="blue-text">105</td>
+                        <td class="blue-text">10th</td>
+                        <td class="blue-text">A</td>
+                        <td><span class="status active">Active</span></td>
+                        <td class="actions-links">
+                            <a href="#">View</a> |
+                            <a href="#">Edit</a> |
+                            <a href="#">Delete</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+<footer class="footer">
+        <div class="footer-links">
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+
+        <p class="copyright">
+            ©2024 EduLink. All rights reserved.
+        </p>
+    </footer>
+</body>
+</html>

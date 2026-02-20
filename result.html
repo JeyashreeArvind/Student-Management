@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+     <link rel="stylesheet" href="Layout13.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+   <style>
+   .body-result{
+    padding: 40px 80px;
+   }
+   h1 {
+        font-size: 36px;
+        margin-bottom: 30px;
+    }
+
+    h2 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .results-container {
+        background: #ffffff;
+        border-radius: 12px;
+        border: 2px solid #2b6cb0;
+        overflow: hidden;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    thead {
+        background-color: #e9eef3;
+        font-weight: 600;
+    }
+
+    th, td {
+        padding: 22px 25px;
+        text-align: left;
+        vertical-align: top;
+    }
+
+    th {
+        color: #2d3748;
+        font-size: 16px;
+    }
+
+    tbody tr {
+        border-top: 1px solid #d1d5db;
+    }
+tbody tr:hover {
+        background-color: #f9fafb;
+    }
+
+    .marks {
+        color: #2b6cb0;
+        line-height: 1.6;
+    }
+
+    .total {
+        color: #2b6cb0;
+        font-weight: 600;
+    }
+
+    .status {
+        display: inline-block;
+        background-color: #4CAF50;
+        color: white;
+        padding: 8px 25px;
+        border-radius: 10px;
+        font-weight: 600;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+    }.action-link {
+        color: #2b6cb0;
+        font-weight: 600;
+        text-decoration: none;
+    }
+
+    .action-link:hover {
+        text-decoration: underline;
+    }
+
+    .download-section {
+        text-align: right;
+        margin-top: 30px;
+    }
+
+    .download-btn {
+        background-color: #e2e8f0;
+        border: none;
+        padding: 14px 28px;
+        border-radius: 10px;
+        font-weight: 600;
+        cursor: pointer;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+        margin-bottom: 200px;
+    }.download-btn:hover {
+        background-color: #cbd5e1;
+    }
+
+    @media (max-width: 768px) {
+        body {
+            padding: 20px;
+        }
+
+        th, td {
+            padding: 15px;
+            font-size: 14px;
+        }
+
+        h1 {
+            font-size: 28px;
+        }
+    }
+
+   </style>
+   </head>
+<body>
+ <header class="navbar">
+    <div class="logos" onclick="window.location.href='Home.html'">
+        <img src="logo.png">
+        <h2>EduLink</h2>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="student-dashboard.html">Dashboard</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="result.html" class="active">Result</a>
+        <a href="fees.html">Fees</a>
+        <a href="profile.html">Profile</a>
+        <button class="login-btn" onclick="goLogin()">Login</button>
+    </nav>
+    <script>
+    function goLogin(){
+        window.location.href = "Login.html";
+    }
+
+</script>
+
+    <div class="menu-toggle" id="menuToggle">
+        ☰
+    </div>
+</header>
+<div class="body-result">
+<h1>My Results</h1>
+<h2>Exam Results</h2>
+
+<div class="results-container">
+    <table>
+        <thead>
+            <tr>
+                <th>Exam Name</th>
+                <th>Subject-wise Marks</th>
+                <th>Total Marks</th>
+                <th>Grade / Result Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Unit Test</td>
+                <td class="marks">
+                    Math: 90, Science: 85,<br>
+                    English: 92
+                </td>
+                <td class="total">267</td>
+                <td><span class="status">Pass</span></td>
+                <td><a href="#" class="action-link">View detailed result</a></td>
+                </tr>
+
+            <tr>
+                <td>Mid Term</td>
+                <td class="marks">
+                    Math: 75, Science: 80,<br>
+                    English: 78
+                </td>
+                <td class="total">233</td>
+                <td><span class="status">Pass</span></td>
+                <td><a href="#" class="action-link">View detailed result</a></td>
+            </tr>
+
+            <tr>
+                <td>Final</td>
+                <td class="marks">
+                    Math: 88, Science: 90,<br>
+                    English: 85
+                </td>
+                <td class="total">263</td>
+                <td><span class="status">Pass</span></td>
+                <td><a href="#" class="action-link">View detailed result</a></td>
+            </tr>
+             </tbody>
+    </table>
+</div>
+
+<div class="download-section">
+    <button class="download-btn">Download marksheet (PDF)</button>
+</div>
+
+</div>
+
+<footer class="footer">
+        <div class="footer-links">
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+
+        <p class="copyright">
+            ©2024 EduLink. All rights reserved.
+        </p>
+    </footer>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student Management System</title>
+<link rel="stylesheet" href="Layout13.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+   <style>
+    
+.dashboard-container {
+    max-width: 1300px;
+    margin:auto;
+    margin: 100px;
+}
+
+/* Dropdown styling */
+.filter-section {
+    display: flex;
+    gap: 100px;
+    flex-direction: column;
+    margin-bottom: 50px;
+}
+
+.select-wrapper {
+    position: relative;
+    background-color: #f0f0f6;
+    border: 1px solid #e2e6ff;
+    border-radius: 4px;
+    padding: 8px 12px;
+    width: 100%;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+select {
+    width: 100%;
+    border: none;
+    background-color: transparent;
+    -webkit-appearance: none; /* Remove default arrow in Chrome/Safari */
+    -moz-appearance: none;    /* Remove default arrow in Firefox */
+    appearance: none;         /* Remove default arrow */
+    cursor: pointer;
+    font-size: 20px;
+    padding-right: 40px; /* Space for custom arrow */
+}
+
+/* Table styling */
+.table-container {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    overflow-x: auto; /* Ensures responsiveness on small screens */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    border: 1px solid #4D7399;
+    border-radius: 12px;
+}
+
+th, td {
+    padding: 30px 20px;
+    border-bottom: 1px solid #4D7399 ;
+}
+
+thead th {
+    background-color: #eef1f4;
+    font-weight: bold;
+    color: #333;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+
+
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Basic responsiveness for smaller screens */
+@media (max-width: 600px) {
+    .filter-section {
+        flex-direction: column;
+    }
+}
+   </style>
+</head>
+<body>
+<header class="navbar">
+    <div class="logos" onclick="window.location.href='Home.html'">
+        <img src="logo.png">
+        <h2>EduLink</h2>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="teacher-dashboard.html" class="active">Dashboard</a>
+        <a href="Attendance2.html" class="active">Attendance</a>
+        <a href="Marks.html" class="active">Marks</a>
+        <a href="Classes.html">Classes</a>
+        <a href="Report.html">Report</a>
+        <a href="Profile1.html">Profile</a>
+        <button class="login-btn" onclick="goLogin()">Login</button>
+    </nav>
+    <script>
+    function goLogin(){
+        window.location.href = "Login.html";
+    }
+
+</script>
+
+    <div class="menu-toggle" id="menuToggle">
+        ☰
+    </div>
+</header>
+
+<script>
+    const toggle = document.getElementById("menuToggle");
+    const nav = document.getElementById("navLinks");
+
+    toggle.addEventListener("click", () => {
+        nav.classList.toggle("show");
+    });
+</script>
+
+<div class="dashboard-container">
+        <!-- Dropdown Sections -->
+        <div class="filter-section">
+            <div class="select-wrapper">
+                <select id="select-exam">
+                    <option value="">Select Exam</option>
+                </select>
+            </div>
+            <div class="select-wrapper">
+                <select id="select-class-subject">
+                    <option value="">Select Class & Subject</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Results Table Section -->
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Student Name</th>
+                        <th>Roll No.</th>
+                        <th>Marks</th>
+                        <th>Total / Grade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Liam Harper</td>
+                        <td>101</td>
+                        <td>85</td>
+                        <td>A</td>
+                    </tr>
+                    <tr>
+                        <td>Olivia Bennett</td>
+                        <td>102</td>
+                        <td>92</td>
+                        <td>A+</td>
+                    </tr>
+                    <tr>
+                        <td>Noah Carter</td>
+                        <td>103</td>
+                        <td>78</td>
+                        <td>B</td>
+                    </tr>
+                    <tr>
+                        <td>Emma Hayes</td>
+                        <td>104</td>
+                        <td>88</td>
+                        <td>A</td>
+                    </tr>
+                    <tr>
+                        <td>Jackson Reed</td>
+                        <td>105</td>
+                        <td>95</td>
+                        <td>A+</td>
+                    </tr>
+                    <tr>
+                        <td>Ava Morgan</td>
+                        <td>106</td>
+                        <td>72</td>
+                        <td>C</td>
+                    </tr>
+                    <tr>
+                        <td>Aiden Foster</td>
+                        <td>107</td>
+                        <td>80</td>
+                        <td>B</td>
+                    </tr>
+                    <tr>
+                        <td>Chloe Evans</td>
+                        <td>108</td>
+                        <td>90</td>
+                        <td>A</td>
+                    </tr>
+                    <tr>
+                        <td>Lucas Parker</td>
+                        <td>109</td>
+                        <td>65</td>
+                        <td>D</td>
+                    </tr>
+                    <tr>
+                        <td>Sophia Hughes</td>
+                        <td>110</td>
+                        <td>82</td>
+                        <td>B</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

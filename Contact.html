@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="Layout13.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+   <style>
+   /* Section */
+.contact-section {
+    padding: 80px 100px;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+/* Headings */
+.main-heading {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.sub-text {
+    max-width: 900px;
+    font-size: 14px;
+    color: #4D7399;
+    margin-bottom: 60px;
+    line-height: 1.6;
+}
+
+/* Contact Info */
+.contact-info h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.info-block {
+    margin-bottom: 35px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #d1d5db;
+    width: 300px;
+}
+
+.info-block h4 {
+    font-size: 14px;
+    color: #4b6b8a;
+    margin-bottom: 8px;
+}
+
+.info-block p {
+    font-size: 14px;
+    font-weight: 500;
+    color: #111827;
+    line-height: 1.6;
+}
+
+.form-container {
+    width: 600px;
+    margin: 100px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #1a1a1a;
+}
+input::placeholder{
+    color: #4D7399;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 18px;
+    margin-bottom: 35px;
+    border-radius: 10px;
+    border: 1px solid #4D7399;
+    background-color: #f4f6f8;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+textarea {
+    height: 180px;
+    resize: none;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #2a5c8f;
+    box-shadow: 0 0 5px rgba(42, 92, 143, 0.3);
+}
+
+.btn {
+    width: 220px;
+    padding: 15px;
+    border-radius: 12px;
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    background: linear-gradient(to right, #2a5c8f, #0f2b46);
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+   </style>
+</head>
+<body>
+ <header class="navbar">
+    <div class="logos" onclick="window.location.href='Home.html'">
+        <img src="logo.png" >
+        <h2 >EduLink</h2>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="Home.html" >Home</a>
+        <a href="Aboutus.html">About Us</a>
+        <a href="Features.html">Features</a>
+        <a href="Contact.html" class="active">Contact</a>
+        <button class="login-btn" onclick="goLogin()">Login</button>
+    </nav>
+    <script>
+    function goLogin(){
+        window.location.href = "Login.html";
+    }
+
+</script>
+
+    <div class="menu-toggle" id="menuToggle">
+        ☰
+    </div>
+</header>
+
+<script>
+    const toggle = document.getElementById("menuToggle");
+    const nav = document.getElementById("navLinks");
+
+    toggle.addEventListener("click", () => {
+        nav.classList.toggle("show");
+    });
+</script>
+
+<section class="contact-section">
+    <div class="container">
+
+        <h1 class="main-heading">Contact Us</h1>
+
+        <p class="sub-text">
+            We’re here to help! Reach out to us for any questions, support, or demo requests. 
+            Our team is dedicated to providing you with the best assistance possible.
+        </p>
+
+        <div class="contact-wrapper">
+
+            <!-- Left Side -->
+            <div class="contact-info">
+                <h2>Contact Information</h2>
+
+                <div class="info-block">
+                    <h4>Email</h4>
+                    <p>support@edulink.com</p>
+                </div>
+             <div class="info-block">
+                    <h4>Phone</h4>
+                    <p>+1 (555) 123-4567</p>
+                </div>
+
+                <div class="info-block">
+                    <h4>Office Hours</h4>
+                    <p>Mon - Fri: 9 AM - 5 PM</p>
+                    <p>(EST)</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<h3 style="margin-left: 100px;">Send Us a Message</h3>
+<div class="form-container">
+        <form>
+            
+            <label>Name</label>
+            <input type="text" placeholder="Your Name">
+
+            <label>Email</label>
+            <input type="email" placeholder="Your Email">
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Your Phone Number">
+
+            <label>Message</label>
+            <textarea placeholder=""></textarea>
+
+            <button type="submit" class="btn">Submit Enquiry</button>
+
+        </form>
+    </div>
+
+</body>
+</html>

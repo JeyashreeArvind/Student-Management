@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EduLink - Login</title>
+    <style>
+        
+
+.body-login {
+    font-family: Arial, sans-serif;
+    background-color:black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 1200px;
+}
+
+h2,h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: rgb(101, 99, 99);
+    cursor: pointer;
+}
+
+.input-group {
+    margin-bottom: 1rem;
+}
+
+
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 24px;
+}
+
+button {
+    width: 50%;
+    margin-left: 250px;
+    padding: 1rem;
+    border: none;
+    border-radius: 12px;
+     background: linear-gradient(135deg, #0f3057, #0056b3);
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+
+
+    </style>
+</head>
+<body>
+    <div class="body-login">
+    <div class="login-container">
+        <form id="loginForm">
+            <h2 onclick="goHome()">EduLink</h2>
+            <h1>Welcome to EduLink</h1>
+            <div class="input-group">
+                
+                <input type="email" id="email" placeholder="Email" required>
+            </div>
+            <div class="input-group">
+              
+                <input type="password" id="password" placeholder="Password" required>
+            </div>
+            <div class="input-group">
+               
+                <select id="role" required>
+                    <option value="">Select Role</option>
+                    <option value="admin">Admin</option>
+                    <option value="teacher">Teacher</option>
+                    <option value="student">Student</option>
+                </select>
+            </div>
+            <button type="submit">Login</button>
+        </form>
+    </div>
+    </div>
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(event) {
+    event.preventDefault(); // Prevent the default form submission
+
+    const role = document.getElementById('role').value;
+
+    switch (role) {
+        case 'admin':
+            window.location.href = 'dashboard.html';
+            break;
+        case 'teacher':
+            window.location.href = 'teacher-dashboard.html';
+            break;
+        case 'student':
+            window.location.href = 'student-dashboard.html';
+            break;
+        default:
+            alert('Please select a valid role.');
+    }
+});
+
+    </script>
+    
+    <script>
+const email=document.getElementById('email');
+const password=document.getElementById('password');
+email.onclick = () => email.value = 'gayathiri@gmail.com';
+password.onclick = () =>password.value = '232356535';
+</script>
+
+
+
+<script>
+    function goHome(){
+        window.location.href = "Home.html";
+    }
+
+</script>
+
+</body>
+</html>

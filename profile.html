@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+     <link rel="stylesheet" href="Layout13.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+   <style>
+   
+.profile-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    margin-bottom: 100px;
+}
+
+h1 {
+    color: #000000;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #000000;
+    font-size: 16px;
+    border-bottom: 1px solid #cecdcd;
+    padding-bottom: 10px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.label {
+    color:#4D7399;
+    font-size: 14px;
+    margin-bottom: 100px;
+}
+
+.value {
+    color: #000000;
+    font-size: 14px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Adjustments for the Class & Section layout */
+.info-section:nth-of-type(2) .info-grid {
+    grid-template-columns: 1fr;
+}
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    height:400px;
+   
+}
+
+.button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; 
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 5px;
+    height: 350px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.action-btn {
+    font-family: sans-serif;
+    padding: 10px 15px;
+    text-align: left;
+    border: 1px solid #ccc;
+    background-color: #e3e0e0;
+    color:black;
+    cursor: pointer;
+    width: 1200px; /* Adjust width as needed */
+    border-radius: 3px;
+    font-size: 22px;
+}
+
+.action-btn:hover {
+    background-color: #f9f9f9;
+}
+   </style>
+   </head>
+<body>
+ <header class="navbar">
+    <div class="logos" onclick="window.location.href='Home.html'">
+        <img src="logo.png">
+        <h2>EduLink</h2>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="student-dashboard.html">Dashboard</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="result.html">Result</a>
+        <a href="fees.html">Fees</a>
+        <a href="profile.html" class="active">Profile</a>
+        <button class="login-btn" onclick="goLogin()">Login</button>
+    </nav>
+    <script>
+    function goLogin(){
+        window.location.href = "Login.html";
+    }
+
+</script>
+
+    <div class="menu-toggle" id="menuToggle">
+        ☰
+    </div>
+</header>
+
+
+<div class="profile-container">
+        <h1>My Profile</h1>
+
+        <section class="info-section">
+            <h2>Personal Information</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="label">Student Name</span>
+                    <span class="value">Ethan Harper</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Roll Number</span>
+                    <span class="value">2023-SH-1234</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="label">Class & Section</span>
+                    <span class="value">Grade 10 - A</span>
+                </div>
+            </div>
+        </section>
+         <section class="info-section">
+            <h2>Contact Details</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="label">Email</span>
+                    <span class="value">ethan.harper@example.com</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Phone Number</span>
+                    <span class="value">+1 (555) 123-4567</span>
+                </div>
+            </div>
+        </section>
+    </div>
+    <div class="menu">
+    <div class="button-container">
+        <h2 style="text-align: left;">Actions</h2>
+        <button class="action-btn">Edit Profile (Limited)</button>
+        <button class="action-btn">Change Password</button>
+        <button class="action-btn" onclick="logoutRedirect()">Logout →</button>
+    </div>
+    </div>
+    <script>
+        function logoutRedirect() {
+            window.location.href = "Home.html";
+        }
+    </script>
+<footer class="footer">
+        <div class="footer-links">
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+
+        <p class="copyright">
+            ©2024 EduLink. All rights reserved.
+        </p>
+    </footer>

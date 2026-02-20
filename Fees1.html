@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="Layout13.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+   <style>
+.container{
+    width:1300px;
+    margin: 100px;
+}  
+.container h1 {
+    font-size: 40px;
+    margin-bottom: 40px;
+    color: #111827;
+}
+
+.container h2 {
+    font-size: 26px;
+    margin-bottom: 25px;
+    color: #111827;
+}
+
+.table-card {
+    background: #ffffff;
+    border: 2px solid #4D7399 ;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background-color: #f9fafb;
+}
+
+th {
+    text-align: left;
+    padding: 18px 20px;
+    font-weight: 600;
+    font-size: 16px;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+td {
+    padding: 22px 20px;
+    font-size: 16px;
+    color: #4b5563;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Blue color for amount columns */
+td:nth-child(2),
+td:nth-child(3),
+td:nth-child(4) {
+    color: #4D7399 ;
+    font-weight: 500;
+}
+
+   </style>
+</head>
+<body>
+ <header class="navbar">
+    <div class="logos" onclick="window.location.href='Home.html'">
+        <img src="logo.png">
+        <h2>EduLink</h2>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="Teachers.html" class="active">Teachers</a>
+        <a href="Students.html" class="active">Students</a>
+        <a href="Attendance1.html" class="active">Attendance</a>
+        <a href="Examresults.html"class="active">Exams & Results</a>
+        <a href="Fees1.html"class="active">Fees</a>
+        <a href="Settings.html">Settings</a>
+        <button class="login-btn" onclick="goLogin()">Login</button>
+    </nav>
+    <script>
+    function goLogin(){
+        window.location.href = "Login.html";
+    }
+
+</script>
+
+    <div class="menu-toggle" id="menuToggle">
+        ☰
+    </div>
+</header>
+
+<script>
+    const toggle = document.getElementById("menuToggle");
+    const nav = document.getElementById("navLinks");
+
+    toggle.addEventListener("click", () => {
+        nav.classList.toggle("show");
+    });
+</script>
+
+ <div class="container">
+        <h1>Fees Management</h1>
+        <h2>Fee Structure</h2>
+
+        <div class="table-card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Class</th>
+                        <th>Total Fees</th>
+                        <th>Paid</th>
+                        <th>Pending</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Class 10</td>
+                        <td>$5000</td>
+                        <td>$4500</td>
+                        <td>$500</td>
+                    </tr>
+                    <tr>
+                         <td>Class 11</td>
+                        <td>$6000</td>
+                        <td>$5500</td>
+                        <td>$500</td>
+                    </tr>
+                    <tr>
+                        <td>Class 12</td>
+                        <td>$7000</td>
+                        <td>$6500</td>
+                        <td>$500</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+<footer class="footer">
+        <div class="footer-links">
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+
+        <p class="copyright">
+            ©2024 EduLink. All rights reserved.
+        </p>
+    </footer>
+</body>
+</html>

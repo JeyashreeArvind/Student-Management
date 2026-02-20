@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student Management System</title>
+<link rel="stylesheet" href="Layout13.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+   <style>
+    /* styles.css */
+
+
+.dashboard {
+  max-width: 1400px;
+  margin: auto;
+  padding: 20px;
+}
+
+header {
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #2c3e50;
+}
+
+.quick-actions {
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+.quick-actions h2 {
+  margin-bottom: 15px;
+  color: #34495e;
+}
+
+.quick-actions button {
+  background: #dcdddd;
+  color: black;
+  border: none;
+  padding: 12px 20px;
+  margin: 0 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+.quick-actions button:hover {
+  background: #2980b9;
+}
+
+.classes h2 {
+  margin-bottom: 20px;
+  padding: 40px;
+  border-radius: 12px;
+  background-color:#dce3ea ;
+  color:black;
+  text-align: center;
+}
+
+.class-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.class-card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  text-align: center;
+}
+
+.class-card img {
+  max-width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.class-card h3 {
+  margin: 10px 0;
+  color: #2c3e50;
+}
+
+.class-card p {
+  color: #7f8c8d;
+}
+
+.container {
+    max-width: 1300px;
+    margin: auto;
+}
+
+.section-header {
+    background-color: #c4d8e8;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.section-header h2 {
+    margin: 0;
+    color: #333;
+    text-align: center;
+}
+
+.content-section {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.content-item {
+    display: flex;
+    align-items: center;
+}
+
+.image-placeholder img {
+    width: 300px; /* Adjust size as needed */
+    height: auto;
+    margin-right: 20px;
+}
+
+.text-content h3 {
+    margin-top: 0;
+    color: #000;
+}
+
+.text-content p {
+    margin-bottom: 0;
+    color: #666;
+}
+
+
+   </style>
+</head>
+<body>
+<header class="navbar">
+    <div class="logos" onclick="window.location.href='Home.html'">
+        <img src="logo.png">
+        <h2>EduLink</h2>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="teacher-dashboard.html" class="active">Dashboard</a>
+        <a href="Attendance2.html">Attendance</a>
+        <a href="Marks.html">Marks</a>
+        <a href="Classes.html">Classes</a>
+        <a href="Report.html">Report</a>
+        <a href="Profile1.html">Profile</a>
+        <button class="login-btn" onclick="goLogin()">Login</button>
+    </nav>
+    <script>
+    function goLogin(){
+        window.location.href = "Login.html";
+    }
+
+</script>
+
+    <div class="menu-toggle" id="menuToggle">
+        ☰
+    </div>
+</header>
+
+<script>
+    const toggle = document.getElementById("menuToggle");
+    const nav = document.getElementById("navLinks");
+
+    toggle.addEventListener("click", () => {
+        nav.classList.toggle("show");
+    });
+</script>
+
+<div class="dashboard"> 
+    <header> 
+        <h1>Teacher Dashboard</h1>
+     </header> <section class="quick-actions"> <h2>Quick Actions</h2> <button style="background: linear-gradient(135deg, #0f3057, #0056b3);color: white;">Mark Attendance</button> <button>Enter Marks</button> </section> <section class="classes"> <h2>My Classes</h2> <div class="class-grid"> <div class="class-card"> <img src="maths.jpg" alt="Mathematics"> <h3>Class 10A - Mathematics</h3> <p>Teacher: Mrs. Emily Carter</p> </div>
+<div class="class-card"> <img src="physics.jpg" alt="Physics"> <h3>Class 11B - Physics</h3> <p>Teacher: Mr. David Lee</p> </div> <div class="class-card"> <img src="chemistry.jpg" alt="Chemistry"> <h3>Class 12C - Chemistry</h3> <p>Teacher: Mrs. Sarah Jones</p> </div> </div> </section> </div>
+ <div class="container">
+        <header class="section-header">
+            <h2>Student performance</h2>
+        </header>
+
+        <section class="content-section">
+            <div class="content-item">
+                <div class="image-placeholder">
+                    <!-- Placeholder for the student image -->
+                    <img src="student.jpg" alt="Student working on laptop">
+                </div>
+                <div class="text-content">
+                    <h3>View Student Performance</h3>
+                    <p>Analyze individual student progress and identify areas for improvement.</p>
+                </div>
+            </div>
+        </section>
+
+        <header class="section-header">
+            <h2>Reports</h2>
+        </header>
+
+        <section class="content-section">
+            <div class="content-item">
+                <div class="image-placeholder">
+                    <!-- Placeholder for the report image -->
+                    <img src="report.jpg" alt="Class report document">
+                </div>
+                <div class="text-content">
+                    <h3>Download Class Reports</h3>
+                    <p>Generate and download detailed reports for each class, including attendance and marks.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+
+
+</body>
+</html>

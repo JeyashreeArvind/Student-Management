@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="Layout13.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+   <style>
+    
+
+.container {
+    max-width: 1300px;
+    margin: 100px;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.add-btn {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background-color: #e5e7eb;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+}
+
+.add-btn:hover {
+    background-color: #d1d5db;
+}
+
+/* Table Card */
+.table-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+    overflow: hidden;
+    border: 2px solid #1e3a8a20;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background-color: #f3f4f6;
+}
+
+th {
+    text-align: left;
+    padding: 18px 20px;
+    font-weight: 600;
+    color: #374151;
+    border-bottom: 2px solid #cbd5e1;
+}
+
+td {
+    padding: 22px 20px;
+    border-bottom: 1px solid #e5e7eb;
+    color: black;
+}
+
+/* Blue clickable text */
+.link {
+    color:#4D7399 ;
+    font-weight: 500;
+}
+
+.action {
+    color: #4D7399 ;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.action:hover,
+.link:hover {
+    text-decoration: underline;
+}
+
+/* Remove last row border */
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+   </style>
+</head>
+<body>
+ <header class="navbar">
+    <div class="logos" onclick="window.location.href='Home.html'">
+        <img src="logo.png">
+        <h2>EduLink</h2>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="Teachers.html" class="active">Teachers</a>
+        <a href="Students.html">Students</a>
+        <a href="Attendance1.html">Attendance</a>
+        <a href="Examresults.html">Exams & Results</a>
+        <a href="Fees1.html">Fees</a>
+        <a href="Settings.html">Settings</a>
+        <button class="login-btn" onclick="goLogin()">Login</button>
+    </nav>
+    <script>
+    function goLogin(){
+        window.location.href = "Login.html";
+    }
+
+</script>
+
+    <div class="menu-toggle" id="menuToggle">
+        ☰
+    </div>
+</header>
+
+<script>
+    const toggle = document.getElementById("menuToggle");
+    const nav = document.getElementById("navLinks");
+
+    toggle.addEventListener("click", () => {
+        nav.classList.toggle("show");
+    });
+</script>
+
+<div class="container">
+        <div class="header">
+            <h1>Teacher Management</h1>
+            <button class="add-btn">Add Teacher</button>
+        </div>
+
+        <div class="table-card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Teacher Name</th>
+                        <th>Subject</th>
+                        <th>Class Assigned</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Ms. Emily Carter</td>
+                        <td class="link">Mathematics</td>
+                        <td class="link">Grade 10</td>
+                        <td class="action">Edit</td>
+                    </tr>
+                    <tr>
+                        <td>Mr. David Lee</td>
+                        <td class="link">Science</td>
+                        <td class="link">Grade 11</td>
+                        <td class="action">Edit</td>
+                    </tr>
+
+                    <tr>
+                        <td>Dr. Sarah Jones</td>
+                        <td class="link">English</td>
+                        <td class="link">Grade 12</td>
+                        <td class="action">Edit</td>
+                    </tr>
+
+                    <tr>
+                        <td>Prof. Michael Brown</td>
+                        <td class="link">History</td>
+                        <td class="link">Grade 9</td>
+                        <td class="action">Edit</td>
+                    </tr>
+                    <tr>
+                        <td>Mrs. Olivia Green</td>
+                        <td class="link">Physics</td>
+                        <td class="link">Grade 11</td>
+                        <td class="action">Edit</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+
+<footer class="footer">
+        <div class="footer-links">
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+
+        <p class="copyright">
+            ©2024 EduLink. All rights reserved.
+        </p>
+    </footer>
+</body>
+</html>

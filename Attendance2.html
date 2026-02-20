@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student Management System</title>
+<link rel="stylesheet" href="Layout13.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+   <style>
+    .container {
+    padding: 60px 100px;
+}
+
+h1 {
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 60px;
+    color: #1c232b;
+}
+
+/* Form Group */
+.form-group {
+    width: 600px;
+    margin-bottom: 60px;
+    position: relative;
+}
+
+.form-group select,
+.form-group input {
+    width: 100%;
+    padding: 20px 50px 20px 20px;
+    font-size: 20px;
+    border-radius: 8px;
+    border: 1px solid #9ea7b3;
+    background-color: #cfd3d8;
+    outline: none;
+    appearance: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    cursor: pointer;
+}
+
+/* Blue active border (like second box in image) */
+.form-group.active select {
+    border: 2px solid #1e4f8a;
+}
+
+/* Custom Arrow */
+.form-group::after {
+    content: "⌄";
+    font-size: 26px;
+    color: #496b8a;
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+/* Date input arrow fix */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    opacity: 0;
+    cursor: pointer;
+}
+ .container1 {
+        width: 90%;
+        margin: 40px auto;
+        background: #f5f6f7;
+        border: 2px solid #2b5fa8;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 100px;
+    }
+
+    thead {
+        background-color: #dfe3e8;
+    }
+
+    thead th {
+        padding: 18px;
+        text-align: left;
+        font-size: 18px;
+        font-weight: 600;
+        border-bottom: 2px solid #2b5fa8;
+        }
+
+    tbody tr {
+        border-bottom: 1px solid #d1d5db;
+    }
+
+    tbody td {
+        padding: 35px 18px;
+        font-size: 17px;
+        color: #333;
+    }
+
+    tbody td:nth-child(2) {
+        color: #3f6fa5;
+        font-weight: 500;
+    }
+
+    tbody td:last-child {
+        text-align: center;
+    }
+
+    /* Custom Checkbox */
+    input[type="checkbox"] {
+        width: 22px;
+        height: 22px;
+        accent-color: #2e7d32; /* Green color */
+        cursor: pointer;
+    }
+    .download-btn {
+        background-color: #c3c5c8;
+        border: none;
+        color: white;
+        padding: 14px 28px;
+        border-radius: 10px;
+        font-weight: 600;
+        cursor: pointer;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+        margin-bottom: 200px;
+        float: right;
+    }
+   </style>
+</head>
+<body>
+<header class="navbar">
+    <div class="logos" onclick="window.location.href='Home.html'">
+        <img src="logo.png">
+        <h2>EduLink</h2>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="teacher-dashboard.html" class="active">Dashboard</a>
+        <a href="Attendance2.html" class="active">Attendance</a>
+        <a href="Marks.html">Marks</a>
+        <a href="Classes.html">Classes</a>
+        <a href="Report.html">Report</a>
+        <a href="Profile1.html">Profile</a>
+        <button class="login-btn" onclick="goLogin()">Login</button>
+    </nav>
+    <script>
+    function goLogin(){
+        window.location.href = "Login.html";
+    }
+
+</script>
+
+    <div class="menu-toggle" id="menuToggle">
+        ☰
+    </div>
+</header>
+
+<script>
+    const toggle = document.getElementById("menuToggle");
+    const nav = document.getElementById("navLinks");
+
+    toggle.addEventListener("click", () => {
+        nav.classList.toggle("show");
+    });
+</script>
+
+<div class="container">
+        <h1>Attendance Management</h1>
+
+        <div class="form-group">
+            <select>
+                <option selected disabled>Select Class</option>
+                <option>Class 1</option>
+                <option>Class 2</option>
+                <option>Class 3</option>
+            </select>
+        </div>
+
+        <div class="form-group active">
+            <select>
+                <option selected disabled>Select Section</option>
+                <option>A</option>
+                <option>B</option>
+                <option>C</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <input type="date" placeholder="Select Date">
+        </div>
+         </div>
+
+         <div class="container1">
+    <table>
+        <thead>
+            <tr>
+                <th>Student Name</th>
+                <th>Roll Number</th>
+                <th>Attendance</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Liam Carter</td>
+                <td>101</td>
+                <td><input type="checkbox" checked></td>
+            </tr>
+            <tr>
+                <td>Olivia Bennett</td>
+                <td>102</td>
+                <td><input type="checkbox" checked></td>
+            </tr>
+
+            <tr>
+                <td>Noah Foster</td>
+                <td>103</td>
+                <td><input type="checkbox"></td>
+            </tr>
+
+            <tr>
+                <td>Ava Harper</td>
+                <td>104</td>
+                <td><input type="checkbox"></td>
+            </tr>
+
+            <tr>
+                <td>Ethan Hayes</td>
+                <td>105</td>
+                <td><input type="checkbox"></td>
+            </tr>
+            <tr>
+                <td>Isabella Reed</td>
+                <td>106</td>
+                <td><input type="checkbox"></td>
+            </tr>
+
+            <tr>
+                <td>Mason Coleman</td>
+                <td>107</td>
+                <td><input type="checkbox"></td>
+            </tr>
+            <tr>
+                <td>Sofia Jenkins</td>
+                <td>108</td>
+                <td><input type="checkbox"></td>
+            </tr>
+            <tr>
+                <td>Alexander Pierce</td>
+                <td>109</td>
+                <td><input type="checkbox"></td>
+            </tr>
+            <tr>
+                <td>Mia Sullivan</td>
+                <td>110</td>
+                <td><input type="checkbox"></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<button class="download-btn" style="color: black;margin-right: 100px;">Update Attendance</button>
+ <button class="download-btn" style="background: linear-gradient(135deg, #0f3057, #0056b3);">Mark Attendance</button>
+</body>
+</html>

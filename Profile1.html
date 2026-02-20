@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student Management System</title>
+<link rel="stylesheet" href="Layout13.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+   <style>
+   
+
+.profile-container {
+    
+    padding: 30px;
+    max-width: 800px;
+    margin-left: 100px;
+    
+}
+
+h1 {
+    color: #333;
+    border-bottom: 2px solid #f4f4f4;
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: #555;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #666;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+    padding: 10px;
+    border: 1px solid #bfbaba;
+    border-radius: 14px;
+    width: 100%;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+}
+
+.button-group {
+    margin-top: 30px;
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn.primary {
+    background-color: #007bff;
+    color: white;
+}
+
+.btn.secondary {
+    background-color: #e9e9e9;
+    color: #333;
+}
+
+.btn.logout {
+    background-color: #007bff; /* Same blue as edit profile */
+    color: white;
+    margin-left: auto; /* Pushes the logout button to the right */
+}
+   </style>
+</head>
+<body>
+<header class="navbar">
+    <div class="logos" onclick="window.location.href='Home.html'">
+        <img src="logo.png">
+        <h2>EduLink</h2>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="teacher-dashboard.html" class="active">Dashboard</a>
+        <a href="Attendance2.html">Attendance</a>
+        <a href="Marks.html">Marks</a>
+        <a href="Classes.html">Classes</a>
+        <a href="Report.html">Report</a>
+        <a href="Profile1.html">Profile</a>
+        <button class="login-btn" onclick="goLogin()">Login</button>
+    </nav>
+    <script>
+    function goLogin(){
+        window.location.href = "Login.html";
+    }
+
+</script>
+
+    <div class="menu-toggle" id="menuToggle">
+        ☰
+    </div>
+</header>
+
+<script>
+    const toggle = document.getElementById("menuToggle");
+    const nav = document.getElementById("navLinks");
+
+    toggle.addEventListener("click", () => {
+        nav.classList.toggle("show");
+    });
+</script>
+
+<div class="profile-container">
+        <h1>My Profile</h1>
+        <form action="#" method="post">
+            <div class="section">
+                <h2>Name & Employee ID</h2>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name">
+                    </div>
+                    <div class="form-group">
+                        <label for="employee-id">Employee ID</label>
+                        <input type="text" id="employee-id" name="employee-id">
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Assigned classes & subjects</h2>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="class1">Class</label>
+                        <input type="text" id="class1" name="class1">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject1">Subject</label>
+                        <input type="text" id="subject1" name="subject1">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="class2">Class</label>
+                        <input type="text" id="class2" name="class2">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject2">Subject</label>
+                        <input type="text" id="subject2" name="subject2">
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Contact details</h2>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button type="button" class="btn primary">Edit Profile</button>
+                <button type="button" class="btn secondary">Change Password</button>
+                <button type="button" class="btn primary logout" onclick="window.location.href='Home.html'">→ Logout</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
